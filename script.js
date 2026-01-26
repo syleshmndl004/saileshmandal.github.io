@@ -1,5 +1,4 @@
 document.addEventListener('DOMContentLoaded', function () {
-    // Contact Form Submission
     const form = document.querySelector('#contact-form');
     if (form) {
         form.addEventListener('submit', function (e) {
@@ -19,7 +18,6 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // Mobile Menu Toggle
     const navLinks = document.querySelector('.nav-links');
     const navToggle = document.createElement('div');
     navToggle.classList.add('nav-toggle');
